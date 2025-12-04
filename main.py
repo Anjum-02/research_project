@@ -1,0 +1,1 @@
+print('Research project template running successfully!')
